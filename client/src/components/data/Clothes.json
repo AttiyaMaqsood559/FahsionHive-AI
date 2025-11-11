@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Floral Lawn Kurta",
+    "brand": "Khaadi",
+    "type": "Kurta",
+    "fabric": "Lawn",
+    "color": "Blue",
+    "price": 3200,
+    "image": "khaadi-lawn-blue.webp",
+    "description": "Lightweight floral lawn kurta perfect for summer."
+  },
+  {
+    "id": 2,
+    "name": "Embroidered Chiffon Dress",
+    "brand": "Sana Safinaz",
+    "type": "Dress",
+    "fabric": "Chiffon",
+    "color": "Red",
+    "price": 7500,
+    "image": "sana-chiffon-red.webp",
+    "description": "Elegant chiffon dress with embroidery for parties."
+  },
+  {
+    "id": 3,
+    "name": "Cotton Stitched Shirt",
+    "brand": "Gul Ahmed",
+    "type": "Shirt",
+    "fabric": "Cotton",
+    "color": "White",
+    "price": 1800,
+    "image": "gul-cotton-white.webp",
+    "description": "Comfortable cotton shirt, stitched, casual wear."
+  },
+  {
+    "id": 4,
+    "name": "Unstitched Lawn Fabric",
+    "brand": "Alkaram Studio",
+    "type": "Fabric",
+    "fabric": "Lawn",
+    "color": "Green",
+    "price": 1500,
+    "image": "gul-cotton-white.webp",
+    "description": "Premium unstitched lawn fabric, perfect for summer tailoring."
+  },
+  {
+    "id": 5,
+    "name": "Silk Party Top",
+    "brand": "Maria B",
+    "type": "Top",
+    "fabric": "Silk",
+    "color": "Pink",
+    "price": 4200,
+    "image": "gul-cotton-white.webp",
+    "description": "Stylish silk top for evening parties."
+  },
+  {
+    "id": 6,
+    "name": "Printed Lawn Kurti",
+    "brand": "Sapphire",
+    "type": "Kurta",
+    "fabric": "Lawn",
+    "color": "Yellow",
+    "price": 2500,
+    "image": "gul-cotton-white.webp",
+    "description": "Bright printed lawn kurti for casual wear."
+  },
+  {
+    "id": 7,
+    "name": "Chiffon Dupatta",
+    "brand": "Beechtree",
+    "type": "Accessory",
+    "fabric": "Chiffon",
+    "color": "Peach",
+    "price": 1200,
+    "image": "gul-cotton-white.webp",
+    "description": "Soft chiffon dupatta to pair with any outfit."
+  },
+  {
+    "id": 8,
+    "name": "Embroidered Silk Dress",
+    "brand": "Nishat Linen",
+    "type": "Dress",
+    "fabric": "Silk",
+    "color": "Black",
+    "price": 6800,
+    "image": "gul-cotton-white.webp",
+    "description": "Luxury silk dress with embroidery for evening events."
+  }
+]
